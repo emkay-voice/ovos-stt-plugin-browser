@@ -28,6 +28,7 @@ dependencies = [
 Homepage = "https://github.com/emkay-voice/ovos-stt-plugin-browser"
 Issues = "https://github.com/emkay-voice/ovos-stt-plugin-browser/issues"
 Emkay = "https://github.com/emkay-voice/emkay"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-stt-plugin-browser/main/icon.png"
 
 [project.entry-points."opm.stt"]
 ovos-stt-plugin-browser = "ovos_stt_plugin_browser:BrowserSTT"

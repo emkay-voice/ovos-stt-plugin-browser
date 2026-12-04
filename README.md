@@ -1,4 +1,4 @@
-# ovos-stt-plugin-browser
+# <img src='icon.png' card_color='#000000' width='50' height='50' style='vertical-align:bottom'/> ovos-stt-plugin-browser
 
 An [OpenVoiceOS](https://openvoiceos.org) speech-to-text plugin that uses the
 **browser's own speech recognition** (the Web Speech API): Google's in Chrome
