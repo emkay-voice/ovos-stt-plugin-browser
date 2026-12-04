@@ -41,4 +41,4 @@ The language is OVOS' own (`lang`).
 
 ## License
 
-Apache-2.0
+Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
